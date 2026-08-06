@@ -1,0 +1,9 @@
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Data handling
+pandas>=2.0.0
+
+# Add source-specific packages as ingestion scripts are built out
+# (e.g. stravalib, lxml for Apple Health XML parsing, etc.)
